@@ -1,0 +1,10 @@
+{
+  "device_id": "LAB-RPL-01",
+  "mahasiswa_nama": "Gilang Dwi Putra",
+  "mahasiswa_nim": "42240187",
+  "status_alarm": "VALID",
+  "pesan": "Kondisi ruang server laboratorium normal (simulasi PlayCanvas P5)",
+  "suhu": 26.0,
+  "kelembapan": 58,
+  "model_scale": 1.0
+}
